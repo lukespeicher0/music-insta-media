@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Linkin Park Hybrid Theory vs Meteora: In the End has 3.49B Spotify streams, but Meteora's songs get played more every day.\n\nTop 4 songs from each album (kworb, Nov 27, 2026): Hybrid Theory (2000) has 6.81B total streams and pulls 3.08M a day. Meteora (2003) has 6.60B total and pulls 3.53M a day, led by Numb (3.01B) and Faint (1.54B). Linkin Park sit at 56.4M monthly listeners.\n\nWhich Linkin Park album aged better?\n\nData: kworb Spotify song totals, Nov 27, 2026 · Spotify monthly listeners, Nov 28, 2026\n\n#linkinpark #meteora #hybridtheory #numetal",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261128-1221-linkin-park-meteora-vs-hybrid/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "look_back",
+ "artists": [
+  "Linkin Park"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Linkin Park",
+  "title": "Numb"
+ },
+ "silent": false,
+ "fresh_until": null,
+ "not_before": null,
+ "added": "2026-11-29T12:29:00Z"
+}
