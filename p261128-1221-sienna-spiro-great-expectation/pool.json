@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "SIENNA SPIRO Great Expectation now gets more Spotify streams a day than Die On This Hill: 2.34M vs 1.55M (kworb, Nov 27, 2026).\n\nGreat Expectation is No.24 on the Spotify global weekly chart after 20 weeks (peak No.18) and No.9 in the UK. Die On This Hill still leads in total, 733.5M streams to 289.7M. The London singer is at 36.1M monthly listeners.\n\nWill Great Expectation become her biggest song?\n\nData: kworb Spotify charts + song totals, Nov 26-27, 2026 · Spotify monthly listeners, Nov 28, 2026\n\n#siennaspiro #greatexpectation #pop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261128-1221-sienna-spiro-great-expectation/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "limelight",
+ "artists": [
+  "SIENNA SPIRO"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "SIENNA SPIRO",
+  "title": "Great Expectation"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-05",
+ "not_before": null,
+ "added": "2026-11-29T12:24:27Z"
+}
