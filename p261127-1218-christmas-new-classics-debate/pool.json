@@ -1,0 +1,42 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Santa Tell Me, Underneath the Tree or Snowman: which is the modern Christmas classic? All three are in the Spotify US top 30 (Nov 25, 2026).\n\nAriana Grande's Santa Tell Me (2014) is No.10 with 799K streams in a day. Kelly Clarkson's Underneath the Tree (2013) is right behind at No.12 with 765K. Sia's Snowman (2017) is No.27 with 622K. Mariah Carey still leads the Christmas pack at No.3.\n\nWhich one belongs next to Mariah?\n\nData: Spotify US daily chart via kworb, Nov 25, 2026\n\n#christmasmusic #arianagrande #kellyclarkson #sia",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261127-1218-christmas-new-classics-debate/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Ariana Grande",
+  "Kelly Clarkson",
+  "Sia"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Ariana Grande",
+  "title": "Santa Tell Me"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-04",
+ "not_before": null,
+ "added": "2026-11-29T12:28:53Z"
+}
