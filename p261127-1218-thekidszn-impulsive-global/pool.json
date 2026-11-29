@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Thekidszn IMPULSIVE just entered the Spotify global chart: No.200 with 1.1M streams in a day (Nov 25, 2026).\n\nOn Oct 15 we flagged IMPULSIVE on Shazam Discovery US at 14.3M total streams. Six weeks later it has 54.3M, and Thekidszn's monthly listeners went from 2.3M to 8.2M. The remix with Jordan Adetunji adds another 8.1M.\n\nWill IMPULSIVE crack the global top 50?\n\nData: kworb Spotify charts + song totals, Nov 25-27, 2026 · Spotify monthly listeners (our tracker)\n\n#thekidszn #impulsive #hiphop #rap",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261127-1218-thekidszn-impulsive-global/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "on_the_rise",
+ "artists": [
+  "Thekidszn"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Thekidszn",
+  "title": "IMPULSIVE"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-04",
+ "not_before": null,
+ "added": "2026-11-29T12:24:33Z"
+}
