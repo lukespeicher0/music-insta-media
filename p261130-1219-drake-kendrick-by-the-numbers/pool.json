@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Drake vs Kendrick Lamar by the numbers: Drake gets 3.5x Kendrick's daily Spotify streams (Nov 30, 2026).\n\nDrake: 53.5M streams a day, 93.9M monthly listeners, One Dance at 4.59B streams. Kendrick: 15.2M a day, 68.3M monthly listeners, Not Like Us at 2.09B, plus Record of the Year at the 2025 Grammys.\n\nStreams or trophies: after the beef, who's winning?\n\nData: kworb Spotify artist pages, Spotify monthly listeners, Nov 30, 2026\n\n#drake #kendricklamar #notlikeus #hiphop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261130-1219-drake-kendrick-by-the-numbers/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Drake",
+  "Kendrick Lamar"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Kendrick Lamar",
+  "title": "Not Like Us"
+ },
+ "silent": false,
+ "fresh_until": null,
+ "not_before": null,
+ "added": "2026-11-30T12:22:17Z"
+}
