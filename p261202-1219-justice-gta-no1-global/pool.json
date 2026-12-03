@@ -1,0 +1,44 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Justice's GTA VI song \"Flower In A Hurricane\" is No.1 on Spotify's global weekly chart (week ending Nov 26, 2026), up 17 places in the first full week after Grand Theft Auto VI came out.\n\nThe track features Tame Impala, SZA and King Gizzard & The Lizard Wizard. 33.7M global streams that week, more than double the week before. Justice went from 9.1M Spotify monthly listeners on Oct 19 to 27.0M on Dec 2.\n\nBut Christmas is here: on the Nov 30 global daily chart, Mariah Carey and Wham! were back above it at No.1 and No.2.\n\nCan a GTA VI song outlast Christmas?\n\nData: Spotify charts via kworb, Spotify monthly listeners · Oct 19-Dec 2, 2026\n\n#justice #gtavi #flowerinahurricane #tameimpala #sza",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261202-1219-justice-gta-no1-global/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "milestones",
+ "artists": [
+  "Justice",
+  "Tame Impala",
+  "SZA",
+  "Mariah Carey",
+  "Wham!"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Justice",
+  "title": "Flower In A Hurricane"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-08",
+ "not_before": null,
+ "added": "2026-12-03T12:20:41Z"
+}
