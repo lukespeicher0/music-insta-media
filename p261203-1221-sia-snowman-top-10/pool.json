@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Sia's \"Snowman\" is back in Spotify's global top 10: No.10 on the Dec 1, 2026 global daily chart with 3.48M streams in one day.\n\nThe song is from Sia's 2017 Christmas album Everyday Is Christmas, and it returns every December. On the global weekly chart (week ending Nov 26) it jumped 27 places to No.18, adding 3.9M streams on the week before. Its best global weekly position so far is No.8.\n\nCan Snowman beat No.8 this Christmas?\n\nData: Spotify global charts via kworb · Nov 26 and Dec 1, 2026\n\n#sia #snowman #christmasmusic #everydayischristmas",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261203-1221-sia-snowman-top-10/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "milestones",
+ "artists": [
+  "Sia"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Sia",
+  "title": "Snowman"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-10",
+ "not_before": null,
+ "added": "2026-12-03T12:25:51Z"
+}
