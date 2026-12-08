@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Olivia Dean \"Man I Need\" vs Sam Fender \"Rein Me In\": on Dec 3, 2026 her solo hit was No.2 in Australia and her duet with Sam Fender was No.3, 5,924 streams apart.\n\nIn the UK it flips: Rein Me In No.7, Man I Need No.11. Man I Need has 1.58B Spotify streams; Rein Me In became the UK's longest-running No.1 by British artists. Olivia Dean has 52.8M monthly listeners, Sam Fender 18.8M.\n\nWhich one is the bigger Olivia Dean song?\n\nData: kworb Spotify charts, Dec 3, 2026; Spotify, Dec 5, 2026; Stereogum\n\n#oliviadean #samfender #manineed #reinmein",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261205-1218-olivia-dean-man-i-need-or-rein/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Olivia Dean",
+  "Sam Fender"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Olivia Dean",
+  "title": "Man I Need"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-12",
+ "not_before": null,
+ "added": "2026-12-08T12:22:10Z"
+}
