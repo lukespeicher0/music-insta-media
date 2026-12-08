@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Jung Kook x Code Kunst \"Love Is Blind\" debuted at No.8 on Spotify's global daily chart with 3.77M streams (Dec 3, 2026).\n\nIt's not a Jung Kook single. It's the title track of Korean producer Code Kunst's sixth album, out Dec 3, his first full-length in about three years. It also entered Spotify Korea at No.14 and the US at No.114.\n\nCode Kunst has 1.8M monthly listeners. Jung Kook has 14.2M.\n\nSo whose hit is it, the producer's or the feature's?\n\nData: kworb Spotify daily charts, Dec 3, 2026; Spotify, Dec 5, 2026\n\n#jungkook #codekunst #loveisblind #kpop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261205-1217-jungkook-love-is-blind-no8/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "release_scorecard",
+ "artists": [
+  "Jung Kook",
+  "CODE KUNST"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "CODE KUNST",
+  "title": "Love is Blind (Feat. Jung Kook of BTS)"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-10",
+ "not_before": null,
+ "added": "2026-12-08T12:18:49Z"
+}
