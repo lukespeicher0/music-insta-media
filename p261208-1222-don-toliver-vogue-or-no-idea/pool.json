@@ -1,0 +1,42 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Don Toliver \"VOGUE\" with Tame Impala and FKA twigs hit No.2 on Spotify US daily, three days after NITROUS came out on Dec 4, 2026.\n\nIt has 8.7M global streams so far. His biggest solo song, \"No Idea\", sits at 1.44B. Don Toliver has 22.1B Spotify streams across 240 tracks and 48.7M monthly listeners.\n\nWhich is his best song: VOGUE or No Idea?\n\nData: kworb Spotify charts, Dec 6-7, 2026; Spotify, Dec 8, 2026\n\n#dontoliver #nitrous #vogue #tameimpala #fkatwigs",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261208-1222-don-toliver-vogue-or-no-idea/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Don Toliver",
+  "Tame Impala",
+  "FKA twigs"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Don Toliver",
+  "title": "VOGUE"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-14",
+ "not_before": null,
+ "added": "2026-12-08T12:26:51Z"
+}
