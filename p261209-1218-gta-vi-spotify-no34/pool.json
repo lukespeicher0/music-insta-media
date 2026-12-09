@@ -1,0 +1,43 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Grand Theft Auto VI is now No.34 on Spotify's monthly listeners ranking: 67M listeners for a video game soundtrack, as of Dec 9, 2026.\n\nThat's more than Harry Styles (64.8M) and Beyoncé (60.7M), and just 1.1M behind Travis Scott, who is on the album. On Oct 15 our tracker had GTA VI at 18.2M. Grand Theft Auto VI: The Album (Atlantic, Nov 20, 2026) also went No.1 on the Billboard 200, the first video game soundtrack to do it.\n\nShould a game soundtrack count as an artist?\n\nData: kworb Spotify listeners, Dec 9, 2026; Spotify; Wikipedia\n\n#gta6 #gtavi #travisscott #spotify #soundtrack",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261209-1218-gta-vi-spotify-no34/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "milestones",
+ "artists": [
+  "Grand Theft Auto VI",
+  "Travis Scott",
+  "Harry Styles",
+  "Beyoncé"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Travis Scott",
+  "title": "Burn This Shit Down (from GTAVI: The Album)"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-15",
+ "not_before": null,
+ "added": "2026-12-09T12:19:59Z"
+}
