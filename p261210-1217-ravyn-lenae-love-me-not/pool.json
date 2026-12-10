@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Ravyn Lenae's Love Me Not is No.21 on Spotify's global daily chart again: 2.88M streams on Dec 8, 2026, after 630 days on the chart.\n\nThe Bird's Eye single came out May 3, 2024. A TikTok mashup with Solange's Losing You took it to No.5 on the Billboard Hot 100, and it now has 1.66B Spotify streams. Ravyn Lenae is at 35.6M monthly listeners.\n\nLove Me Not: song of the decade?\n\nData: kworb Spotify charts, Dec 8-9, 2026; Spotify; Wikipedia\n\n#ravynlenae #lovemenot #rnb #spotify",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261210-1217-ravyn-lenae-love-me-not/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "milestones",
+ "artists": [
+  "Ravyn Lenae"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Ravyn Lenae",
+  "title": "Love Me Not"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-16",
+ "not_before": null,
+ "added": "2026-12-10T12:21:28Z"
+}
