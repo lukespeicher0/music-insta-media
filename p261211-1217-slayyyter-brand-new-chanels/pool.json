@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Slayyyter's brand new chanel$ has 86.1M Spotify streams, already past BEAT UP CHANEL$ at 58.1M, a song a year older.\n\nbrand new chanel$ (Jul 31, 2026) opens wor$t man in america, the 9-track 'brother album' to WOR$T GIRL IN AMERICA, out Dec 4, 2026 on RECORDS/Columbia. It still pulls 1.21M streams a day, and Slayyyter is up to 13M monthly listeners from 9.9M on Oct 15.\n\nBEAT UP CHANEL$ or brand new chanel$?\n\nData: kworb Spotify totals, Dec 10, 2026; Spotify; The Fader\n\n#slayyyter #wortmaninamerica #brandnewchanels #pop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261211-1217-slayyyter-brand-new-chanels/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "release_scorecard",
+ "artists": [
+  "Slayyyter"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Slayyyter",
+  "title": "brand new chanel$"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-18",
+ "not_before": null,
+ "added": "2026-12-11T12:21:39Z"
+}
