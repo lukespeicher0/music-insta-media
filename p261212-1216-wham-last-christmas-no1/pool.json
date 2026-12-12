@@ -1,0 +1,42 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Wham!'s Last Christmas is No.1 on Spotify's global weekly chart, passing Mariah Carey's All I Want for Christmas Is You.\n\nWeek of Dec 10, 2026: Last Christmas 44.2M streams (up 7.2M), All I Want for Christmas Is You 42.7M at No.2. Across all their weeks on the chart Mariah still leads, 2.26B to 1.97B. In the US neither is on top: Brenda Lee's Rockin' Around The Christmas Tree is No.1, Mariah No.4.\n\nWho really owns Christmas: Mariah or Wham!?\n\nData: kworb Spotify Global + US Weekly, Dec 10, 2026\n\n#wham #lastchristmas #mariahcarey #christmasmusic",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261212-1216-wham-last-christmas-no1/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "chart_report",
+ "artists": [
+  "Wham!",
+  "Mariah Carey",
+  "Brenda Lee"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Wham!",
+  "title": "Last Christmas"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-18",
+ "not_before": null,
+ "added": "2026-12-12T12:19:46Z"
+}
