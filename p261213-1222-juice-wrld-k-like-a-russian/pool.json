@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Juice WRLD's K Like A Russian came out officially on Dec 11, 2026, seven years after his death, and debuted at No.139 on Spotify's US daily chart with 387K streams.\n\nThe vault song had 783K Spotify streams by Dec 12. Juice WRLD is at 30.1M monthly listeners and 47.9B Spotify streams in total, still about 11.8M a day. Lucid Dreams alone has 3.17B.\n\nShould the Juice WRLD vault stay open?\n\nData: kworb Spotify charts and totals, Dec 11-12, 2026; Spotify; HotNewHipHop\n\n#juicewrld #klikearussian #hiphop No.999",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261213-1222-juice-wrld-k-like-a-russian/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "limelight",
+ "artists": [
+  "Juice WRLD"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Juice WRLD",
+  "title": "K Like A Russian"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-18",
+ "not_before": null,
+ "added": "2026-12-13T12:27:50Z"
+}
