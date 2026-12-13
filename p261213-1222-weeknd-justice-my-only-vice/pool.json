@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "The Weeknd and Justice's My Only Vice debuted at No.38 on Spotify's global daily chart: 2.38M streams on Dec 11, 2026, its release day.\n\nIt's from Justice's Grand Theft Auto VI: Original Score, and The Weeknd performed it at The Game Awards on Dec 10. Their first song together, Wake Me Up from Hurry Up Tomorrow (2025), sits at 118.8M Spotify streams and still adds about 137K a day.\n\nWake Me Up or My Only Vice?\n\nData: kworb Spotify charts, Dec 11-12, 2026; Spotify; Beatportal\n\n#theweeknd #justice #myonlyvice #gta6 #electronic",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261213-1222-weeknd-justice-my-only-vice/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "The Weeknd",
+  "Justice"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Justice",
+  "title": "My Only Vice"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-19",
+ "not_before": null,
+ "added": "2026-12-13T12:27:44Z"
+}
