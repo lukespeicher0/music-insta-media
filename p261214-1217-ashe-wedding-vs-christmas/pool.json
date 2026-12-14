@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Ashe \"Stop The Wedding!\" is the only non-Christmas song left in Spotify's global top 8 (weekly chart, week ending Dec 10, 2026).\n\nOn Dec 12 the global daily top 10 was all holiday songs, led by Wham! \"Last Christmas\" (7.95M). Stop The Wedding! did 4,292,788 streams and landed at No.11. On Nov 16, 4,294,699 streams made it No.1. Same song, same streams, ten places lower.\n\nWeekly: No.6 with 29.3M in its 13th week. Ashe is up from 21.2M monthly listeners (Oct 15) to 43.3M (Dec 14).\n\nDoes it climb back once Christmas ends?\n\nData: Spotify charts via kworb, Spotify listeners · Nov 16-Dec 14, 2026\n\n#ashe #stopthewedding #christmasmusic #popmusic",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261214-1217-ashe-wedding-vs-christmas/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "limelight",
+ "artists": [
+  "Ashe",
+  "Wham!"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Ashe",
+  "title": "Stop The Wedding!"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-20",
+ "not_before": null,
+ "added": "2026-12-14T12:21:29Z"
+}
