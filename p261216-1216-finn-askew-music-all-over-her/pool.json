@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Finn Askew \"Music All Over Her Body\" started in Denmark and is now on Spotify's global chart.\n\nIt first charted on Nov 16, 2026 at No.140 in Denmark. On Dec 14 it was No.2 there, No.9 in Norway, No.39 in the UK (a new peak) and debuted at No.153 globally with 1,292,230 streams, charting in 18 countries.\n\nThe British singer-songwriter behind \"Roses\" went from 2.4M monthly listeners on Dec 10 to 3.3M on Dec 16.\n\nDoes it become a global hit?\n\nData: Spotify charts via kworb, Spotify listeners · Nov 16-Dec 16, 2026\n\n#finnaskew #musicalloverherbody #popmusic",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261216-1216-finn-askew-music-all-over-her/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "breakout_moment",
+ "artists": [
+  "Finn Askew"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Finn Askew",
+  "title": "Music All Over Her Body"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-19",
+ "not_before": null,
+ "added": "2026-12-16T12:20:36Z"
+}
