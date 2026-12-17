@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Anuel AA holds the entire top 5 of Spotify's Argentina daily chart (Dec 15, 2026) with songs from Real Hasta la Muerte II.\n\nThe 23-song album came out Nov 26, 2026, his birthday. On the Dec 15 charts: Vuelve No.1, Sexo Nama No.2, Neblina No.3 in Argentina; No.1 to No.3 in Chile; Vuelve jumped 30 spots to No.58 globally with 1.92M streams, +296K in a day.\n\nHis Spotify monthly listeners went from 48.4M on Nov 21 to 52.6M on Dec 17.\n\nSettle this: is Real Hasta la Muerte II better than the first one?\n\nData: Spotify charts via kworb, Spotify listeners · Nov 21-Dec 17, 2026\n\n#anuelaa #realhastalamuerte2 #vuelve #reggaeton",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261217-1212-anuel-argentina-top-5/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "limelight",
+ "artists": [
+  "Anuel AA"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Anuel AA",
+  "title": "Vuelve"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-22",
+ "not_before": null,
+ "added": "2026-12-17T12:16:48Z"
+}
