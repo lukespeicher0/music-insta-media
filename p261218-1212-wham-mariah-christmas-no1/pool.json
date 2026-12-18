@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Wham!'s Last Christmas is beating Mariah Carey's All I Want for Christmas Is You on Spotify: No.1 global for the week of Dec 4-10, 2026, with 44.2M streams to Mariah's 42.7M.\n\nIt's the same on the Dec 16 daily charts: 6.53M vs 6.17M globally, No.3 vs No.4 in the US, No.1 vs No.2 in the UK. Last Christmas is also back at No.1 on the UK Official Singles Chart, with Mariah at No.3. Mariah still has more monthly listeners: 86.8M to Wham!'s 63.8M.\n\nLast Christmas or All I Want for Christmas Is You?\n\nData: kworb Spotify charts, Dec 4-16, 2026; Spotify; Official Charts\n\n#wham #lastchristmas #mariahcarey #alliwantforchristmasisyou #christmasmusic",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261218-1212-wham-mariah-christmas-no1/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Wham!",
+  "Mariah Carey"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Wham!",
+  "title": "Last Christmas"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-25",
+ "not_before": null,
+ "added": "2026-12-18T12:15:48Z"
+}
