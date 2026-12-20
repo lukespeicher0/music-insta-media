@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Lilah Pate more than doubled her Spotify monthly listeners in 8 days: 21.6K on Dec 12, 46.4K on Dec 20, 2026.\n\nThe jump followed Crying While Kissing (Dec 11), her third single, written with Jules Paymer and Matt Parad and produced by Parad. On Nov 5 she had 7.8K listeners. You may know her from Outer Banks, The Summer I Turned Pretty or The Runarounds, and she's joining Taylor Sheridan's Frisco King.\n\nIs Lilah Pate pop's next breakout?\n\nData: Spotify monthly listeners (our daily tracker), Nov 5 to Dec 20, 2026; artistrack\n\n#lilahpate #cryingwhilekissing #newpop #therunarounds",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261220-1220-lilah-pate-crying-while-kissin/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "on_the_rise",
+ "artists": [
+  "Lilah Pate"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Lilah Pate",
+  "title": "Crying While Kissing"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-27",
+ "not_before": null,
+ "added": "2026-12-20T12:23:11Z"
+}
