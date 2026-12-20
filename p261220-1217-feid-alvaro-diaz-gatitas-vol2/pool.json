@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Feid and Alvaro Diaz just dropped a joint EP, Babyxxita Mor (Dec 18, 2026), and it has a sequel on it: Gatitas sandungueras vol. 2.\n\nThe original GATITAS SANDUNGUERAS - VOL.1 sits at 219.8M Spotify streams. The EP opener Romansexx del Ruido debuted at No.169 on Spotify's global daily chart with 1.33M streams on its first day (Dec 18). Feid has 37.5M monthly listeners, Alvaro Diaz 11.7M.\n\nGatitas sandungueras: vol.1 or vol.2?\n\nData: kworb Spotify global daily, Dec 18, 2026; kworb; Spotify, Dec 20, 2026\n\n#feid #alvarodiaz #babyxxitamor #reggaeton",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261220-1217-feid-alvaro-diaz-gatitas-vol2/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "release_scorecard",
+ "artists": [
+  "Feid",
+  "Alvaro Diaz"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Feid",
+  "title": "Romansexx del Ruido"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-26",
+ "not_before": null,
+ "added": "2026-12-20T12:19:45Z"
+}
