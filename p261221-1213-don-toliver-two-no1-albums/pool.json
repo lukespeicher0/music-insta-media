@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Don Toliver got two No.1 albums on the Billboard 200 in 2026: OCTANE and NITROUS.\n\nOCTANE opened at No.1 on the chart dated Feb 14 with 162,000 US units. NITROUS, out Dec 4 with Tame Impala and FKA twigs on VOGUE, topped the chart dated Dec 19 with 207,000, his biggest week ever. Billboard says he is the first solo act with two No.1 albums this year. His Spotify monthly listeners went from 46.8M on Dec 4 to 52.6M on Dec 21.\n\nOctane or Nitrous: which is his better 2026 album?\n\nData: Billboard 200 (via Hypebeast); Spotify, Dec 4-21, 2026; kworb\n\n#dontoliver #nitrous #octane #hiphop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261221-1213-don-toliver-two-no1-albums/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "milestones",
+ "artists": [
+  "Don Toliver"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Don Toliver",
+  "title": "VOGUE"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-28",
+ "not_before": null,
+ "added": "2026-12-21T12:15:19Z"
+}
