@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Olivia Dean's NPR Tiny Desk concert got 4.3M views in its first 24 hours after it went up on Dec 10, 2026, the biggest first day the series has had (via Hypebeast).\n\nShe played Lady Lady, Man I Need, So Easy (To Fall In Love), Slowly and A Couple Minutes. Since then her Spotify monthly listeners went from 54.8M on Dec 10 to 59.8M on Dec 23, and Man I Need is past 1.65B Spotify streams.\n\nWill Olivia Dean pass 60M monthly listeners?\n\nData: Hypebeast; Spotify (our tracker), Dec 10-23, 2026; kworb, Dec 23, 2026\n\n#oliviadean #tinydesk #manineed #soul",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261223-1214-olivia-dean-tiny-desk-record/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "limelight",
+ "artists": [
+  "Olivia Dean"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Olivia Dean",
+  "title": "Man I Need"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-30",
+ "not_before": null,
+ "added": "2026-12-23T12:16:11Z"
+}
