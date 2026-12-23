@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Drake's ICEMAN is out-streaming Views on Spotify every day: 4.81M daily streams vs 4.33M (kworb, Dec 23, 2026).\n\nViews (2016, One Dance, Hotline Bling) still leads on total, 13.2B to ICEMAN's 2.54B. ICEMAN is one of three Drake albums in 2026, with HABIBTI and MAID OF HONOUR, each past 600M streams.\n\nICEMAN or Views: which is the better Drake album?\n\nData: kworb (Spotify album streams), Dec 23, 2026; Complex\n\n#drake #iceman #views #hiphop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261223-1214-drake-iceman-outstreams-views/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Drake"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Drake",
+  "title": "One Dance"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-02",
+ "not_before": null,
+ "added": "2026-12-23T12:19:38Z"
+}
