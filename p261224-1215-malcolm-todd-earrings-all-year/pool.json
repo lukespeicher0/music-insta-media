@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Malcolm Todd's Earrings is 2 years old and still one of the biggest songs of 2026: 851.4M Spotify streams and 38 weeks on the Spotify global weekly chart.\n\nIt opened his 2024 mixtape Sweet Boy, went viral on TikTok this year, and Columbia sent it to US pop radio on Apr 14, 2026. Its best week on the Spotify US chart was No.2, it reached No.17 on the Billboard Hot 100, and on Dec 22, with the Christmas songs everywhere, it was still No.40 worldwide.\n\nIs Earrings the song of 2026?\n\nData: kworb (Spotify charts), Dec 17-22, 2026; Wikipedia\n\n#malcolmtodd #earrings #sweetboy #indiepop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261224-1215-malcolm-todd-earrings-all-year/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "milestones",
+ "artists": [
+  "Malcolm Todd"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Malcolm Todd",
+  "title": "Earrings"
+ },
+ "silent": false,
+ "fresh_until": "2026-12-31",
+ "not_before": null,
+ "added": "2026-12-24T12:19:54Z"
+}
