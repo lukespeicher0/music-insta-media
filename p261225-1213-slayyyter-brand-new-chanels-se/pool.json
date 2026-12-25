@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Slayyyter's brand new chanel$ already beat the original: 102.6M Spotify streams vs 61.2M for BEAT UP CHANEL$ (kworb, Dec 24, 2026).\n\nBEAT UP CHANEL$ came out Aug 1, 2025 as the lead single of WOR$T GIRL IN AMERICA. Its sister track brand new chanel$ arrived Jul 31, 2026 and now does 1.09M streams a day, five times the original's 205K. Her new album wor$t man in america came out Dec 4, 2026, and her Spotify monthly listeners went from 9.9M on Oct 15 to 14.1M on Dec 25.\n\nThe original or the sequel: which chanel$ song is better?\n\nData: kworb (Spotify streams), Dec 24, 2026; Spotify monthly listeners\n\n#slayyyter #brandnewchanels #beatupchanels #pop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261225-1213-slayyyter-brand-new-chanels-se/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Slayyyter"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Slayyyter",
+  "title": "brand new chanel$"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-04",
+ "not_before": null,
+ "added": "2026-12-25T12:18:29Z"
+}
