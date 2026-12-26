@@ -1,0 +1,42 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Spotify's most-streamed song of 2026 came out in 2022: Djo's End of Beginning, now at 3.16B Spotify streams (kworb, Dec 25, 2026).\n\nJoe Keery's project Djo released End of Beginning on the album Decide on Sep 16, 2022. It went viral on TikTok in 2024, came back after the Stranger Things finale and peaked at No.6 on the Hot 100 in January 2026. It still does 1.86M Spotify streams a day. It is not alone: No.2 of Spotify Wrapped 2026 was Dominic Fike's Babydoll (2018), No.4 Justin Bieber's Beauty And A Beat (2012).\n\nA 2022 song as 2026's No.1: deserved or a fluke?\n\nData: Spotify Wrapped 2026 (Dec 2, 2026); kworb (Spotify streams), Dec 25, 2026; Wikipedia\n\n#djo #endofbeginning #spotifywrapped #indie",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261226-1213-djo-end-of-beginning-2022-song/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "milestones",
+ "artists": [
+  "Djo",
+  "Dominic Fike",
+  "Justin Bieber"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Djo",
+  "title": "End of Beginning"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-05",
+ "not_before": null,
+ "added": "2026-12-26T12:15:07Z"
+}
