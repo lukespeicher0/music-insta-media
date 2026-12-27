@@ -1,0 +1,42 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Don Toliver's VOGUE with Tame Impala and FKA twigs does 1.36M Spotify streams a day, more than any other song of his (kworb, Dec 26, 2026).\n\nVOGUE is track 2 on NITROUS, his self-produced album out Dec 4, 2026 on Cactus Jack and Atlantic. It already has 55.2M streams. His next best song by daily streams, E85, does 675K. No Pole from Love Sick (2023) has 1.12B streams and does 657K a day. His Spotify monthly listeners went from 44.6M on Nov 15 to 53.1M on Dec 27.\n\nDon Toliver's best song: No Pole or VOGUE?\n\nData: kworb (Spotify streams), Dec 26, 2026; Spotify monthly listeners\n\n#dontoliver #nitrous #vogue #tameimpala #fkatwigs",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261227-1215-don-toliver-vogue-no-pole/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "release_scorecard",
+ "artists": [
+  "Don Toliver",
+  "Tame Impala",
+  "FKA twigs"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Don Toliver",
+  "title": "VOGUE (feat. Tame Impala & FKA twigs)"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-03",
+ "not_before": null,
+ "added": "2026-12-27T12:17:41Z"
+}
