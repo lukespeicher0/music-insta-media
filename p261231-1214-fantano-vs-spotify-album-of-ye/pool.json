@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Anthony Fantano's album of the year 2026 is Chat Pile's Who Loves the Sun. Spotify's is Bad Bunny's DeBÍ TiRAR MáS FOToS.\n\nThe Needle Drop's Top 50 Albums of 2026 (Dec 23, 2026) put the Oklahoma City noise rock band's third album at No.1, ahead of Phoebe Bridgers' Lost Weekend. Spotify Wrapped 2026 crowned DeBÍ TiRAR MáS FOToS its global top album for the second year in a row, with more than 5 billion streams in 2026.\n\nOn Dec 31, 2026 Chat Pile had 169.7K Spotify monthly listeners. Bad Bunny had 93.3M.\n\nWho picked the real album of the year: the critic or the streams?\n\nData: The Needle Drop; Spotify Wrapped via Music Business Worldwide; Spotify, Dec 31, 2026\n\n#chatpile #badbunny #theneedledrop #albumoftheyear",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261231-1214-fantano-vs-spotify-album-of-ye/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Chat Pile",
+  "Bad Bunny"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Chat Pile",
+  "title": "Creature"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-10",
+ "not_before": null,
+ "added": "2026-12-31T12:19:55Z"
+}
