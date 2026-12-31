@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Lucy Blue gained 302K Spotify monthly listeners in one week: 448.9K on Dec 24, 2026, 750.9K on Dec 31.\n\nThe Irish singer-songwriter from Dublin put out her single My mess on Dec 17, 2026, and it already has 1.38M Spotify plays, more than half of her TikTok song I Left My Heart (2.4M). Spotify has her on Pop Rising, Indie's Top 50 and Fresh Finds.\n\nWill Lucy Blue pass 1M monthly listeners?\n\nData: Spotify monthly listeners (daily log) and play counts, Dec 24-31, 2026\n\n#lucyblue #mymess #indiepop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p261231-1214-lucy-blue-my-mess-christmas/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "on_the_rise",
+ "artists": [
+  "Lucy Blue"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Lucy Blue",
+  "title": "My mess"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-07",
+ "not_before": null,
+ "added": "2026-12-31T12:20:02Z"
+}
