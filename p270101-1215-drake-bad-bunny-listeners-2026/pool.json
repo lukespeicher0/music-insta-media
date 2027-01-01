@@ -1,0 +1,41 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Drake vs Bad Bunny: Spotify's No.1 artist of 2026 has fewer monthly listeners than Drake.\n\nSpotify Wrapped 2026 (Dec 2, 2026) named Bad Bunny its most-streamed artist in the world for a record fifth time, with more than 19.5 billion streams in 2026. Drake finished No.2.\n\nOn Jan 1, 2027 Drake had 96.2M Spotify monthly listeners, No.11 in the world. Bad Bunny had 93.4M, No.12, down from a peak of 123.9M.\n\nMore streams or more listeners: who really owned 2026?\n\nData: Spotify Wrapped via Music Business Worldwide; kworb, Jan 1, 2027\n\n#drake #badbunny #spotifywrapped #hiphop",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p270101-1215-drake-bad-bunny-listeners-2026/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "head_to_head",
+ "artists": [
+  "Drake",
+  "Bad Bunny"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Drake",
+  "title": "One Dance"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-10",
+ "not_before": null,
+ "added": "2027-01-01T12:23:00Z"
+}
