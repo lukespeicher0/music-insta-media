@@ -1,0 +1,40 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "Clave Especial's SIETE is a top 5 song in Mexico, and the band is from Salinas, California.\n\nThe música mexicana trio released SIETE on Dec 21, 2026 through Street Mob Records. On the Dec 30 Spotify daily chart it climbed 6 places to No.5 in Mexico with 1,110,982 streams, and jumped 99 places to No.56 worldwide.\n\nClave Especial now has 16.2M Spotify monthly listeners and almost 3 billion Spotify streams all time, led by COMO CAPO.\n\nWill SIETE reach No.1 in Mexico?\n\nData: Spotify daily charts via kworb, Dec 30, 2026; Spotify, Jan 1, 2027\n\n#claveespecial #siete #musicamexicana #corridos",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p270101-1215-clave-especial-siete-mexico-to/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "limelight",
+ "artists": [
+  "Clave Especial"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Clave Especial",
+  "title": "SIETE"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-08",
+ "not_before": null,
+ "added": "2027-01-01T12:23:06Z"
+}
