@@ -1,0 +1,42 @@
+{
+ "org": "6ad055959d4f5e38d1dbb75e",
+ "input": {
+  "text": "I Gotta Feeling on New Year's Eve: Black Eyed Peas' 2009 party anthem jumped 116 spots on Spotify's global chart.\n\nOn the Dec 31, 2026 global daily chart, \"I Gotta Feeling\" went from No.134 to No.18 with 2.68M streams, more than double the day before. Michael Jackson's \"Billie Jean\" climbed No.39 to No.9 and Justin Bieber's \"Beauty And A Beat\" with Nicki Minaj rose to No.4. Black Eyed Peas added 1.7M monthly listeners in a day, now 63.7M.\n\nWhat's the real New Year's Eve song?\n\nData: Spotify daily chart via kworb, Dec 31, 2026; listeners via kworb, Jan 2, 2027\n\n#blackeyedpeas #igottafeeling #newyearseve #spotify",
+  "channelId": "6ad055fa778b240e2f139a7c",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "assets": [
+   {
+    "video": {
+     "url": "https://lukespeicher0.github.io/music-insta-media/p270102-1213-i-gotta-feeling-new-years-eve/reel-story.mp4",
+     "metadata": {
+      "thumbnailOffset": 1500
+     }
+    }
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  }
+ },
+ "format": "reel",
+ "kind": "organic",
+ "style": "chart_report",
+ "artists": [
+  "Black Eyed Peas",
+  "Michael Jackson",
+  "Justin Bieber"
+ ],
+ "priority": "normal",
+ "sound": {
+  "artist": "Black Eyed Peas",
+  "title": "I Gotta Feeling"
+ },
+ "silent": false,
+ "fresh_until": "2027-01-05",
+ "not_before": null,
+ "added": "2027-01-02T12:21:03Z"
+}
